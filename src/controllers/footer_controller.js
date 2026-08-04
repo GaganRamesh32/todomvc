@@ -27,7 +27,6 @@ export default class extends Controller {
     window.removeEventListener('todomvc:cleared', this.onCountChange);
   }
 
-  // eslint-disable-next-line class-methods-use-this
   clear() {
     clearCompleted();
   }

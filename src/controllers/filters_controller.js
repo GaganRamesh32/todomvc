@@ -20,12 +20,10 @@ export default class extends Controller {
     }
   }
 
-  // eslint-disable-next-line class-methods-use-this
   setSelected(target) {
     target.classList.add('selected');
   }
 
-  // eslint-disable-next-line class-methods-use-this
   resetSelected(target) {
     target.classList.remove('selected');
   }
