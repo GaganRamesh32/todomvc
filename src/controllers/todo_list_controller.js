@@ -8,7 +8,7 @@ export default class extends Controller {
     if (this.hasItemTemplateTarget) {
       const template = this.itemTemplateTarget.content.cloneNode(true);
       populate(template, event.detail);
-      this.placeholderTarget.append(template);
+      this.placeholderTarget.prepend(template);
     }
   }
 
